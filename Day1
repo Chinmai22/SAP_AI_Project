@@ -1,0 +1,43 @@
+# Understanding the Order-to-Cash Process
+
+## 1. Introduction
+Order-to-Cash is an end-to-end business process
+that starts with a customer order and continues
+through delivery, invoicing and payment.
+
+## 2. Process Flow
+
+Customer Inquiry
+       ↓
+Quotation
+       ↓
+Sales Order
+       ↓
+Outbound Delivery
+       ↓
+Post Goods Issue
+       ↓
+Billing
+       ↓
+Payment and Clearing
+
+## 3. Key SAP SD Documents
+
+- Inquiry
+- Quotation
+- Sales Order
+- Outbound Delivery
+- Billing Document
+
+## 4. Business Benefits
+
+- Better order visibility
+- Improved delivery tracking
+- Accurate billing
+- Reduced manual effort
+- Better customer experience
+
+## 5. Day 1 Learning Outcome
+
+Understood the overall SAP SD Order-to-Cash
+process and its major business documents.
